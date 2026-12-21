@@ -1,0 +1,2 @@
+-keep class com.homeup.pixel.xposed.** { *; }
+-keep class com.homeup.pixel.model.ModuleStatus { *; }

@@ -1,0 +1,26 @@
+# Gradle & Kotlin build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+*.hprof
+
+# Local SDK & machine config
+local.properties
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Keystores & secrets
+*.jks
+*.keystore
+keystore.properties
+
+# Temporary APKs outside releases
+*.apk
+*.aab

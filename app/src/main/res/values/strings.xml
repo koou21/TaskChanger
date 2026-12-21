@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Task Changer</string>
+    <string name="xposed_description">One UI-style Task Changer for Pixel Launcher &amp; AOSP Recents (Stack, Tilt Stack, Grid, Carousel, Mini &amp; tweaks)</string>
+</resources>
